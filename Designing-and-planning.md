@@ -11,6 +11,50 @@
 ### Design Details
 
 #### Model
+![image](https://user-images.githubusercontent.com/112601343/198814894-0d2628f8-f396-4146-9f34-b0bfa968d110.png)
+
+##### Class Detail
+
+User
+-	ID varchar primary key
+-	username varchar
+-	email varchar
+-	chest_size int
+-	waist_size int
+-	thigh_size int
+-	calf_size int
+
+clothes
+-	ID int primary key
+-	style varchar (like pants, shirt, sweater…)
+-	brand varchar
+-	price int
+-	URL varchar
+-	analytics varchar
+-	Photo char (route of photo file)
+
+color
+-	color_name varchar primary key (color code)
+-	color_code char
+
+pants_size (can add OO_size class for concluding other clothes)
+-	waist_size int
+-	hip_size int
+-	thigh_size int
+-	calf_size int
+-	rise int
+-	inseam int
+
+review
+-	ID int primary key
+-	upload_time Datetime
+-	content varchar
+-	photo varchar (route of photo file)
+
+comment
+-	ID int primary key
+-	upload_time Datetime
+-	content varchar
 
 
 #### View
@@ -104,5 +148,22 @@ Scrapped Item | show the review you click | 2 | 5 |  
 </html>
 
 ### Testing Plan
+
+#### Unit Testing
+We will test components and modules by using
+-	React-testing-library, Jest, Enzyme for React(frontend)
+-	Python unit test for Django(backend).
+
+It is important to find bugs in units early to avoid making the problems bigger and development time longer. We will make the code coverage to least 90%
+
+#### Functional Testing
+We will test APIs by also using
+-	React-testing-library, Jest, Enzyme for React(frontend)
+-	Python unit test for Django(backend).
+
+Also we will make the code coverage to least 90%.
+
+#### Integration Testing
+We will use Travis CI for integration testing. It will check that all modules communicate with no problems.
 
 
