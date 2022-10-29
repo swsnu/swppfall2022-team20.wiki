@@ -11,7 +11,8 @@
 ### Design Details
 
 #### Model
-![image](https://user-images.githubusercontent.com/112601343/198814894-0d2628f8-f396-4146-9f34-b0bfa968d110.png)
+![image](https://user-images.githubusercontent.com/112601343/198815389-688ac7ec-c04e-441b-8875-a948820e6781.png)
+
 
 ##### Class Detail
 
