@@ -6,7 +6,7 @@
 
 ### System Architecture
 
-
+<img width="860" alt="image" src="https://user-images.githubusercontent.com/76721027/198815142-cc972ce6-ad09-44e7-9ec9-85a16e324b94.png">
 
 ### Design Details
 
