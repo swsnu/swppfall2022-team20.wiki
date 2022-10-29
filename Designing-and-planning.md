@@ -14,6 +14,9 @@
 
 
 #### View
+![슬라이드1](https://user-images.githubusercontent.com/61084897/198814312-f17b3877-22d8-4e03-8d83-72b6826f7785.JPG)
+![슬라이드2](https://user-images.githubusercontent.com/61084897/198814342-1fb2a6c2-6337-4af3-86fd-c56ce05c38ce.JPG)
+![image](https://user-images.githubusercontent.com/61084897/198814356-afcde7d0-b796-4cab-aaa2-1a76f65ccdc5.png)
 
 
 #### Controller
