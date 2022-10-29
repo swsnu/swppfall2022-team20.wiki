@@ -1,6 +1,6 @@
 # Stylestagram<br />
 
-## Project Requirements and Specification<br />
+## Project Designing and Planning<br />
 
 ### 29/10/2022, Rev. 1.0 - initial version<br />
 
