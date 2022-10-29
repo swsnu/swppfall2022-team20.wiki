@@ -80,6 +80,7 @@ The functionality and the requirement for each page are described as below.
 ### Implementation Plan
 Our implementation plan is to build two pages per sprint. All 3 members of the team participate in programming tasks.
 The dependencies between tasks plays an important part in determining the order of development. We will develop ‘Register’ and ‘Login’ page in sprint 3 which create the user and login. Then ‘Main’,’ Item Review’, ‘Scrapped item’ will be developed in order according to their dependencies.
+
 <img width="457" alt="제목 없음" src="https://user-images.githubusercontent.com/61084897/198814479-f97d53f1-6f6f-4c49-9024-8ee0cd7ac605.png">
 <html>
 <body>
