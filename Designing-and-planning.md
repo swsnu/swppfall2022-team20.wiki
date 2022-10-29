@@ -16,7 +16,33 @@
 #### View
 ![슬라이드1](https://user-images.githubusercontent.com/61084897/198814312-f17b3877-22d8-4e03-8d83-72b6826f7785.JPG)
 ![슬라이드2](https://user-images.githubusercontent.com/61084897/198814342-1fb2a6c2-6337-4af3-86fd-c56ce05c38ce.JPG)
-![image](https://user-images.githubusercontent.com/61084897/198814356-afcde7d0-b796-4cab-aaa2-1a76f65ccdc5.png)
+The functionality and the requirement for each page are described as below.
+1. Register page(‘/signup’)
+- sign up new user
+- get ID, pwd, nickname, email, body size as user inputs
+2. Login page(‘/signin’)
+- Sign in user
+- click register, can navigate to register page
+- After fill the ID and PWD, can navigate to main page
+3. Main page(‘/’)
+- Showing recommended pants picture by inputted size
+- If clicked, clicked pants is modal on main page
+- If click visit, you can go to shop site
+- If click back, navigate to picture list
+- It click add review, can add review by modal
+4. item_reviews page(‘/:id/review’)
+- Showing the reviews of clicked pants
+- If click the review, can see the review image
+- By clicking create comment, you can create the comment
+5. Scrapped item page(‘/scrap’)
+- Can see the scrapped item that you like
+- Can be navigated here by click scrapped item
+- By click home, can navigate to main
+- By click profile, can navigate to user profile
+6. profile(‘/profile’)
+- Can see your ID, nickname, email, body size
+- Can be navigated here by click profile or size on user profile
+- Click next or back, can navigate user profile or body size
 
 
 #### Controller
@@ -52,7 +78,29 @@
 
 
 ### Implementation Plan
+Our implementation plan is to build two pages per sprint. All 3 members of the team participate in programming tasks.
+The dependencies between tasks plays an important part in determining the order of development. We will develop ‘Register’ and ‘Login’ page in sprint 3 which create the user and login. Then ‘Main’,’ Item Review’, ‘Scrapped item’ will be developed in order according to their dependencies.
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-41809ac5-7fff-c1fa-5332-6e0611f35e00"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The division is according to the difficulties of the features. The difficulties of features are expressed as numbers from 1 to 3.</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Page | Feature | Difficulties(1~3) | Sprints | Challenge
+-- | -- | -- | -- | --
+Login | Login to Main | 1 | 3 |  
+Register | Register and enter the size | 1 | 3 |  
+Main | show the recommend pants | 3 | 4 | how to decide recommended items from DB
+Main | modal when click pants | 2 | 4 |  
+Main | modal when add new review | 3 | 4 | put the review in the right DB
+Profile | show the user’s information | 1 | 3-4 |  
+Item Review | show reviews of clicked pants | 3 | 5 |  
+Item Review | modal when click review | 2 | 5 |  
+Scrapped Item | show the item reviews you scrapped | 3 | 5 | gather the reviews in user’s own page
+Scrapped Item | show the review you click | 2 | 5 |  
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
 
 ### Testing Plan
 
