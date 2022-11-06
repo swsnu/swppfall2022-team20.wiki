@@ -1,5 +1,14 @@
-According to our planning, We will develop register, sign in, user profile at sprint 3. 
-Customer registration is really important because each customer has to be recommended different pants information by their size.
-In the sign in, if you have ID, you can enter the main page by entering your ID and PWD. If not, you can click the register button to register.
-In the register, customers input their ID, Password, Nickname, Email in first page, and input chest size, waist size, thigh size, calf size in second page. If you finish all input and you can click sign up button.
-In the main page, you can see the user button at the top right. If you click the user button, there are 3 tabs. Tabs are profile, size and logout. If you click profile, you can see your information that you entered in the register. If you click size, also you can see your size thar you entered in the register. Last, if you click logout, you can logout from the page.
+# Abstraction
+ONFIT is a service for looking for pants who have hesitating by their size. Our main features are easy to find new pants by recommended and looking around reviews of recommended pants. We've not implemented our features yet, so its presentation would be just about its frontend design.
+
+# Scenario
+Register:Demo input the size as well as username, pwd, etc.
+Recommended pants:Demo recommended pants in main page.
+Click pants:Can move to reviews or shop page to know more information.
+Add review:Can add about recommended pants with your picture.
+Scrapped page:When you see the reviews, if you like the review, you can scrap to your own scrapped page.
+User profile:You can see your information that you enter the information when you register.
+
+# Future Implementation plan
+Our core features are recommending pants. So we'll connect frontend and backend with DB from Musinsa. Also, Add review or Scrap will be connected suitably with backend that can save correctly.
+
