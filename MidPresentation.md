@@ -3,10 +3,15 @@ ONFIT is a service for looking for pants who have hesitating by their size. Our 
 
 # Scenario
 Register:Demo input the size as well as username, pwd, etc.
+
 Recommended pants:Demo recommended pants in main page.
+
 Click pants:Can move to reviews or shop page to know more information.
+
 Add review:Can add about recommended pants with your picture.
+
 Scrapped page:When you see the reviews, if you like the review, you can scrap to your own scrapped page.
+
 User profile:You can see your information that you enter the information when you register.
 
 # Future Implementation plan
