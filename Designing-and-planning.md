@@ -61,14 +61,14 @@ comment
 ![슬라이드1](https://user-images.githubusercontent.com/61084897/198814312-f17b3877-22d8-4e03-8d83-72b6826f7785.JPG)
 ![슬라이드2](https://user-images.githubusercontent.com/61084897/198814342-1fb2a6c2-6337-4af3-86fd-c56ce05c38ce.JPG)
 The functionality and the requirement for each page are described as below.
-1. Register page(‘/signup’)
+1. Register page(‘/register’)
 - sign up new user
 - get ID, pwd, nickname, email, body size as user inputs
-2. Login page(‘/signin’)
+2. Login page(‘/’)
 - Sign in user
 - click register, can navigate to register page
 - After fill the ID and PWD, can navigate to main page
-3. Main page(‘/’)
+3. Main page(‘/main’)
 - Showing recommended pants picture by inputted size
 - If clicked, clicked pants is modal on main page
 - If click visit, you can go to shop site
